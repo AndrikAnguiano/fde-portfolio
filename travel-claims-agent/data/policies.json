@@ -1,0 +1,14 @@
+[
+  { "id": "P-501", "holder": "Lena Fischer", "plan": "plus", "options": [], "bought_on": "2026-02-03", "trip": { "to": "Oslo, Norway", "from_date": "2026-03-09", "to_date": "2026-03-15", "cost": 1900 }, "past_claims": [] },
+  { "id": "P-502", "holder": "Mateo Rojas", "plan": "basic", "options": [], "bought_on": "2026-01-20", "trip": { "to": "Hanoi, Vietnam", "from_date": "2026-03-01", "to_date": "2026-03-21", "cost": 1450 }, "past_claims": [] },
+  { "id": "P-503", "holder": "Grace Kimani", "plan": "plus", "options": [], "bought_on": "2026-02-11", "trip": { "to": "Queenstown, New Zealand", "from_date": "2026-03-05", "to_date": "2026-03-19", "cost": 4200 }, "past_claims": [{ "filed_on": "2024-07-02", "about": "Bag returned a day late in Madrid", "result": "Approved, $96.00" }] },
+  { "id": "P-504", "holder": "Samuel Osei", "plan": "basic", "options": [], "bought_on": "2026-03-02", "trip": { "to": "Porto, Portugal", "from_date": "2026-03-12", "to_date": "2026-03-17", "cost": 880 }, "past_claims": [] },
+  { "id": "P-505", "holder": "Ingrid Dahl", "plan": "plus", "options": ["gear"], "bought_on": "2026-02-19", "trip": { "to": "Mexico City, Mexico", "from_date": "2026-03-10", "to_date": "2026-03-24", "cost": 2300 }, "past_claims": [] },
+  { "id": "P-506", "holder": "Rahul Menon", "plan": "plus", "options": ["gear"], "bought_on": "2026-01-29", "trip": { "to": "Athens, Greece", "from_date": "2026-03-14", "to_date": "2026-03-22", "cost": 2050 }, "past_claims": [] },
+  { "id": "P-507", "holder": "Claire Beaumont", "plan": "max", "options": [], "bought_on": "2026-01-08", "trip": { "to": "Kyoto, Japan", "from_date": "2026-04-02", "to_date": "2026-04-16", "cost": 4800 }, "past_claims": [] },
+  { "id": "P-508", "holder": "Yusuf Demir", "plan": "plus", "options": [], "bought_on": "2026-02-24", "trip": { "to": "Montreal, Canada", "from_date": "2026-03-16", "to_date": "2026-03-23", "cost": 1600 }, "past_claims": [] },
+  { "id": "P-509", "holder": "Nora Whitlock", "plan": "basic", "options": [], "bought_on": "2026-02-01", "trip": { "to": "Dublin, Ireland", "from_date": "2026-03-27", "to_date": "2026-03-31", "cost": 1120 }, "past_claims": [] },
+  { "id": "P-510", "holder": "Erik Lindqvist", "plan": "plus", "options": ["gear"], "bought_on": "2026-01-15", "trip": { "to": "Innsbruck, Austria", "from_date": "2026-03-07", "to_date": "2026-03-14", "cost": 2700 }, "past_claims": [] },
+  { "id": "P-511", "holder": "Jonah Pierce", "plan": "basic", "options": [], "bought_on": "2026-02-27", "trip": { "to": "Phuket, Thailand", "from_date": "2026-03-13", "to_date": "2026-03-25", "cost": 1750 }, "past_claims": [] },
+  { "id": "P-512", "holder": "Amara Diallo", "plan": "max", "options": [], "bought_on": "2026-02-08", "trip": { "to": "Cape Town, South Africa", "from_date": "2026-03-11", "to_date": "2026-03-26", "cost": 5100 }, "past_claims": [] }
+]

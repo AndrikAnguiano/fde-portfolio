@@ -1,0 +1,32 @@
+{
+  "sign_off_above": 1500,
+  "plans": {
+    "basic": {
+      "name": "Basic", "deductible": 75, "item_limit": 200,
+      "cancellation": { "maximum": 2000 },
+      "delay": { "maximum": 250, "after_hours": 10 },
+      "late_bags": { "maximum": 150, "after_hours": 18 },
+      "belongings": { "maximum": 1000 },
+      "medical": { "maximum": 50000 }
+    },
+    "plus": {
+      "name": "Plus", "deductible": 40, "item_limit": 400,
+      "cancellation": { "maximum": 6000 },
+      "delay": { "maximum": 600, "after_hours": 5 },
+      "late_bags": { "maximum": 350, "after_hours": 10 },
+      "belongings": { "maximum": 2500 },
+      "medical": { "maximum": 150000 }
+    },
+    "max": {
+      "name": "Max", "deductible": 0, "item_limit": 750,
+      "cancellation": { "maximum": 12000 },
+      "delay": { "maximum": 1200, "after_hours": 3 },
+      "late_bags": { "maximum": 600, "after_hours": 6 },
+      "belongings": { "maximum": 5000 },
+      "medical": { "maximum": 500000 }
+    }
+  },
+  "options": {
+    "gear": "Gear Cover: an item limit of $2,000 for cameras, laptops, skis, snowboards and bicycles"
+  }
+}

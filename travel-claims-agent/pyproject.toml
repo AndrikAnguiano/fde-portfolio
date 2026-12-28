@@ -1,0 +1,29 @@
+[project]
+name = "travel-claims-agent"
+version = "0.1.0"
+description = "An AI agent that decides travel insurance claims, with human sign-off on large payouts"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.141",
+    "httpx>=0.28",
+    "langchain>=1.4",
+    "langchain-openai>=1.6",
+    "python-dotenv>=1.2",
+    "uvicorn>=0.54",
+]
+
+[dependency-groups]
+dev = ["pyright>=1.1", "pytest>=9.1", "ruff>=0.16"]
+
+[tool.pytest.ini_options]
+testpaths = ["backend", "agent"]
+pythonpath = ["."]
+addopts = "--import-mode=importlib"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM"]
+
+[tool.pyright]
+include = ["backend", "agent"]
+venvPath = "."
+venv = ".venv"
