@@ -18,7 +18,11 @@ Built with Python, FastAPI, LangChain, React and TypeScript.
 
 ### [RPA portfolio](https://github.com/AndrikAnguiano/rpa-portfolio)
 
-Automation projects, including Power Automate flows that download official tax documents, a benchmark of attachment retries and a server storage cleanup.
+Automation for real business processes with UiPath and Power Automate. Highlights:
+
+- Automatic retries that eliminated reprocessing requests for missing attachments
+- A root-cause fix that raised free disk space on five servers from as low as 6% to 25-42%
+- Flows that download and file official tax documents
 
 ## Python
 
